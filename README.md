@@ -40,19 +40,9 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://jichangclub.com/wp-content/uploads/2026/10/622cb1d3b4f9b89.png)
+![测速实测](images/mojie-speed-1.jpg)
 
-![测速实测](https://jichangclub.com/wp-content/uploads/2026/10/9988299c370e7c9.png)
-
-测速数据：翻墙中心（过去 90 天中国大陆用户实测）：速度中位数 2.6 MB/s、延迟中位数 418.7ms、稳定性 100%、测试 81 次。德国节点（测机场）：延迟 p50 318ms、速度 p50 67.6Mbps。美国单节点（VPSKnow）：Speedtest 121.95Mbps 下 / 4.20Mbps 上、Ping 246ms。
-
-#### 2. 流媒体解锁报告
-
-流媒体解锁：德国节点（测机场，近 30 天）：Netflix 100%、ChatGPT 100%、TikTok 100%、YouTube Premium 17%、Disney+ 0%、Gemini 0%。美国节点（VPSKnow 2026-10-25）：Netflix 可进片库播放、YouTube 4K@60 可播；ChatGPT / Gemini 仅页面可打开，无真实账号对话证据。注：节点 IP 纯净度一般（机场社团）；19.9 元 130GB 不限时已核实。
-
-#### 3. 节点链路分析
-
-线路为直连，没有专线那么顶，稳定经营多年，日常追剧、上网够用。
+![测速实测](images/mojie-speed-2.jpg)
 
 测速图/数据来源：机场社团、测机场、VPSKnow、翻墙中心。
 
